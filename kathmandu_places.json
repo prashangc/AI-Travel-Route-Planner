@@ -1,0 +1,353 @@
+{
+  "nodes": [
+    {
+      "id": "thamel",
+      "name": "Thamel",
+      "coordinates": [27.7172, 85.3240],
+      "features": ["tourist_area", "shopping", "restaurants"],
+      "type": "commercial"
+    },
+    {
+      "id": "durbar_square",
+      "name": "Kathmandu Durbar Square",
+      "coordinates": [27.7045, 85.3072],
+      "features": ["heritage", "tourist_attraction", "historical"],
+      "type": "cultural"
+    },
+    {
+      "id": "pashupatinath",
+      "name": "Pashupatinath Temple",
+      "coordinates": [27.7105, 85.3486],
+      "features": ["religious", "temple", "tourist_attraction"],
+      "type": "religious"
+    },
+    {
+      "id": "boudhanath",
+      "name": "Boudhanath Stupa",
+      "coordinates": [27.7218, 85.3618],
+      "features": ["religious", "stupa", "tourist_attraction"],
+      "type": "religious"
+    },
+    {
+      "id": "swyambhunath",
+      "name": "Swayambhunath Stupa",
+      "coordinates": [27.7149, 85.2904],
+      "features": ["religious", "stupa", "monkey_temple"],
+      "type": "religious"
+    },
+    {
+      "id": "airport",
+      "name": "Tribhuvan International Airport",
+      "coordinates": [27.6962, 85.3594],
+      "features": ["airport", "transportation"],
+      "type": "transport"
+    },
+    {
+      "id": "new_road",
+      "name": "New Road",
+      "coordinates": [27.7069, 85.3156],
+      "features": ["shopping", "commercial", "busy_street"],
+      "type": "commercial"
+    },
+    {
+      "id": "as_on",
+      "name": "Asan Tole",
+      "coordinates": [27.7089, 85.3189],
+      "features": ["market", "traditional", "busy_area"],
+      "type": "commercial"
+    },
+    {
+      "id": "lazimpat",
+      "name": "Lazimpat",
+      "coordinates": [27.7205, 85.3256],
+      "features": ["embassy_area", "residential", "quiet"],
+      "type": "residential"
+    },
+    {
+      "id": "baluwatar",
+      "name": "Baluwatar",
+      "coordinates": [27.7245, 85.3289],
+      "features": ["government_area", "residential"],
+      "type": "government"
+    },
+    {
+      "id": "kupondole",
+      "name": "Kupondole",
+      "coordinates": [27.7167, 85.3333],
+      "features": ["commercial", "restaurants", "shopping"],
+      "type": "commercial"
+    },
+    {
+      "id": "patan_durbar",
+      "name": "Patan Durbar Square",
+      "coordinates": [27.6736, 85.3240],
+      "features": ["heritage", "tourist_attraction", "historical"],
+      "type": "cultural"
+    },
+    {
+      "id": "bhaktapur_durbar",
+      "name": "Bhaktapur Durbar Square",
+      "coordinates": [27.6714, 85.4294],
+      "features": ["heritage", "tourist_attraction", "historical"],
+      "type": "cultural"
+    },
+    {
+      "id": "garden_of_dreams",
+      "name": "Garden of Dreams",
+      "coordinates": [27.7156, 85.3245],
+      "features": ["park", "garden", "peaceful"],
+      "type": "recreational"
+    },
+    {
+      "id": "narayanhiti_palace",
+      "name": "Narayanhiti Palace Museum",
+      "coordinates": [27.7178, 85.3245],
+      "features": ["museum", "palace", "historical"],
+      "type": "cultural"
+    },
+    {
+      "id": "kathmandu_mall",
+      "name": "Kathmandu Mall",
+      "coordinates": [27.7089, 85.3189],
+      "features": ["shopping_mall", "commercial"],
+      "type": "commercial"
+    },
+    {
+      "id": "civil_mall",
+      "name": "Civil Mall",
+      "coordinates": [27.7069, 85.3156],
+      "features": ["shopping_mall", "commercial"],
+      "type": "commercial"
+    },
+    {
+      "id": "ratna_park",
+      "name": "Ratna Park",
+      "coordinates": [27.7069, 85.3156],
+      "features": ["park", "recreational"],
+      "type": "recreational"
+    },
+    {
+      "id": "tundikhel",
+      "name": "Tundikhel",
+      "coordinates": [27.7069, 85.3156],
+      "features": ["park", "parade_ground", "open_space"],
+      "type": "recreational"
+    },
+    {
+      "id": "kantipath",
+      "name": "Kantipath",
+      "coordinates": [27.7069, 85.3156],
+      "features": ["government_area", "commercial"],
+      "type": "government"
+    }
+  ],
+  "edges": [
+    {
+      "from": "thamel",
+      "to": "durbar_square",
+      "distance": 1.2,
+      "time": 5,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "thamel",
+      "to": "swyambhunath",
+      "distance": 2.1,
+      "time": 8,
+      "road_type": "local",
+      "traffic_level": "low",
+      "construction": false
+    },
+    {
+      "from": "thamel",
+      "to": "new_road",
+      "distance": 0.8,
+      "time": 3,
+      "road_type": "local",
+      "traffic_level": "high",
+      "construction": false
+    },
+    {
+      "from": "durbar_square",
+      "to": "pashupatinath",
+      "distance": 3.5,
+      "time": 12,
+      "road_type": "highway",
+      "traffic_level": "high",
+      "construction": true
+    },
+    {
+      "from": "durbar_square",
+      "to": "airport",
+      "distance": 4.2,
+      "time": 15,
+      "road_type": "highway",
+      "traffic_level": "high",
+      "construction": false
+    },
+    {
+      "from": "pashupatinath",
+      "to": "boudhanath",
+      "distance": 1.8,
+      "time": 6,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "airport",
+      "to": "boudhanath",
+      "distance": 2.5,
+      "time": 9,
+      "road_type": "highway",
+      "traffic_level": "high",
+      "construction": false
+    },
+    {
+      "from": "new_road",
+      "to": "as_on",
+      "distance": 0.5,
+      "time": 2,
+      "road_type": "local",
+      "traffic_level": "high",
+      "construction": false
+    },
+    {
+      "from": "as_on",
+      "to": "kupondole",
+      "distance": 1.5,
+      "time": 6,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "thamel",
+      "to": "lazimpat",
+      "distance": 1.0,
+      "time": 4,
+      "road_type": "local",
+      "traffic_level": "low",
+      "construction": false
+    },
+    {
+      "from": "lazimpat",
+      "to": "baluwatar",
+      "distance": 0.8,
+      "time": 3,
+      "road_type": "local",
+      "traffic_level": "low",
+      "construction": false
+    },
+    {
+      "from": "kupondole",
+      "to": "patan_durbar",
+      "distance": 2.8,
+      "time": 10,
+      "road_type": "highway",
+      "traffic_level": "high",
+      "construction": true
+    },
+    {
+      "from": "patan_durbar",
+      "to": "bhaktapur_durbar",
+      "distance": 8.5,
+      "time": 25,
+      "road_type": "highway",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "thamel",
+      "to": "garden_of_dreams",
+      "distance": 0.3,
+      "time": 1,
+      "road_type": "local",
+      "traffic_level": "low",
+      "construction": false
+    },
+    {
+      "from": "garden_of_dreams",
+      "to": "narayanhiti_palace",
+      "distance": 0.2,
+      "time": 1,
+      "road_type": "local",
+      "traffic_level": "low",
+      "construction": false
+    },
+    {
+      "from": "new_road",
+      "to": "kathmandu_mall",
+      "distance": 0.4,
+      "time": 2,
+      "road_type": "local",
+      "traffic_level": "high",
+      "construction": false
+    },
+    {
+      "from": "kathmandu_mall",
+      "to": "civil_mall",
+      "distance": 0.6,
+      "time": 3,
+      "road_type": "local",
+      "traffic_level": "high",
+      "construction": false
+    },
+    {
+      "from": "civil_mall",
+      "to": "ratna_park",
+      "distance": 0.3,
+      "time": 2,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "ratna_park",
+      "to": "tundikhel",
+      "distance": 0.5,
+      "time": 2,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "tundikhel",
+      "to": "kantipath",
+      "distance": 0.7,
+      "time": 3,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "kantipath",
+      "to": "baluwatar",
+      "distance": 1.2,
+      "time": 5,
+      "road_type": "local",
+      "traffic_level": "low",
+      "construction": false
+    },
+    {
+      "from": "swyambhunath",
+      "to": "kupondole",
+      "distance": 2.3,
+      "time": 8,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    },
+    {
+      "from": "boudhanath",
+      "to": "airport",
+      "distance": 1.8,
+      "time": 7,
+      "road_type": "local",
+      "traffic_level": "medium",
+      "construction": false
+    }
+  ]
+}
